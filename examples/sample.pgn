@@ -1,0 +1,41 @@
+[Event "Rated Blitz game"]
+[WhiteElo "1500"]
+[BlackElo "1600"]
+[Result "1-0"]
+
+1. e4 { [%clk 0:05:00] } e5 { [%clk 0:04:59] } 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 1-0
+
+[Event "Rated Bullet game"]
+[WhiteElo "1100"]
+[BlackElo "1200"]
+[Result "0-1"]
+
+1. f3 e5 2. g4 Qh4# 0-1
+
+[Event "Rated Rapid game"]
+[WhiteElo "1700"]
+[BlackElo "1700"]
+[Result "1/2-1/2"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 1/2-1/2
+
+[Event "Rated Classical game"]
+[WhiteElo "1900"]
+[BlackElo "1850"]
+[Result "1-0"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 1-0
+
+[Event "Rated Blitz game"]
+[WhiteElo "1450"]
+[BlackElo "1410"]
+[Result "0-1"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 0-1
+
+[Event "Rated Rapid game"]
+[WhiteElo "1600"]
+[BlackElo "1650"]
+[Result "1-0"]
+
+1. e4 { [%clk 0:10:00] } c6 2. d4 d5 3. e5 Bf5 1-0

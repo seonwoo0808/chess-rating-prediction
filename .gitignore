@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+/data/
+outputs/
+results/
+*.pt
+*.parquet
+*.zst
+*.part
+*.zip
+*.prof
+*.log
+/origin-data-to-parquet/origin-data-to-parquet
